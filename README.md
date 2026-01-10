@@ -46,3 +46,12 @@ npm run build
 ```sh
 npm run lint
 ```
+
+# 🌿 Mental Health & Wellness Companion
+
+A Vue-based web application designed to support mental well-being through breathing exercises, wellness tracking, and AI-powered support.
+
+## 👥 Team Members
+
+- Lorena – Frontend Developer  
+- [James] – [Backend Developer]
